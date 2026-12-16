@@ -1,0 +1,477 @@
+{
+ "updated": "2026-12-14T22:14:14Z",
+ "championships": [
+  {
+   "id": "motogp",
+   "name": "MotoGP",
+   "color": "#C8102E"
+  },
+  {
+   "id": "worldsbk",
+   "name": "WorldSBK",
+   "color": "#E85D04"
+  }
+ ],
+ "events": [
+  {
+   "id": "worldsbk-1",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Testes Jerez",
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "allDay": true,
+   "location": "Circuito de Jerez",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-2",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Testes Valência",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "allDay": true,
+   "location": "Circuito Ricardo Tormo",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-3",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Testes Portimão",
+   "start": "2027-01-27",
+   "end": "2027-01-29",
+   "allDay": true,
+   "location": "Autódromo Internacional do Algarve",
+   "description": ""
+  },
+  {
+   "id": "motogp-1",
+   "championship": "motogp",
+   "title": "MotoGP - Shakedown (Sepang)",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "allDay": true,
+   "location": "Circuito Internacional de Sepang, Jalan Pekeliling, 64000 Sepang, Selangor, Malásia",
+   "description": ""
+  },
+  {
+   "id": "motogp-2",
+   "championship": "motogp",
+   "title": "MotoGP - Testes Sepang",
+   "start": "2027-01-31",
+   "end": "2027-02-02",
+   "allDay": true,
+   "location": "Circuito Internacional de Sepang, Jalan Pekeliling, 64000 Sepang, Selangor, Malásia",
+   "description": ""
+  },
+  {
+   "id": "motogp-3",
+   "championship": "motogp",
+   "title": "MotoGP - Testes Buriram",
+   "start": "2027-02-06",
+   "end": "2027-02-08",
+   "allDay": true,
+   "location": "Circuito Internacional de Chang, 30, 2, Tambon Isan, Amphoe Mueang Buri Ram, Chang Wat Buri Ram 31000, Tailândia",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-4",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Testes Phillip Island",
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "allDay": true,
+   "location": "Phillip Island Grand Prix Circuit",
+   "description": ""
+  },
+  {
+   "id": "motogp-4",
+   "championship": "motogp",
+   "title": "MotoGP - Testes privados Moto2 (Jerez)",
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "id": "motogp-5",
+   "championship": "motogp",
+   "title": "MotoGP - Testes oficiais Moto3 (Jerez)",
+   "start": "2027-02-18",
+   "end": "2027-02-20",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-5",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Phillip Island (1) - SBK, SSP",
+   "start": "2027-02-19",
+   "end": "2027-02-22",
+   "allDay": true,
+   "location": "Phillip Island Grand Prix Circuit, 381 Back Beach Rd, Ventnor VIC 3922, Austrália",
+   "description": ""
+  },
+  {
+   "id": "motogp-6",
+   "championship": "motogp",
+   "title": "MotoGP - Testes oficiais Moto2 (Jerez)",
+   "start": "2027-02-20",
+   "end": "2027-02-22",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "id": "motogp-7",
+   "championship": "motogp",
+   "title": "MotoGP - Lançamento da temporada",
+   "start": "2027-02-21",
+   "end": "2027-02-22",
+   "allDay": true,
+   "location": "Rio de Janeiro, RJ, Brasil",
+   "description": ""
+  },
+  {
+   "id": "motogp-8",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Tailândia (1)",
+   "start": "2027-03-05",
+   "end": "2027-03-08",
+   "allDay": true,
+   "location": "Circuito Internacional de Chang, 30, 2, Tambon Isan, Amphoe Mueang Buri Ram, Chang Wat Buri Ram 31000, Tailândia",
+   "description": ""
+  },
+  {
+   "id": "motogp-9",
+   "championship": "motogp",
+   "title": "MotoGP - GP do Qatar (2)",
+   "start": "2027-03-12",
+   "end": "2027-03-15",
+   "allDay": true,
+   "location": "Losail International Circuit, Al Wusail, North Relief Road، Doha, Catar",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-6",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Portimão (2) - SBK, SSP, SPB, WCR",
+   "start": "2027-03-19",
+   "end": "2027-03-22",
+   "allDay": true,
+   "location": "Autódromo Internacional do Algarve, Sítio do Escampadinho, Mexilhoeira Grande, 8500-148 Portimão, Portugal",
+   "description": ""
+  },
+  {
+   "id": "motogp-10",
+   "championship": "motogp",
+   "title": "MotoGP - GP do Brasil (3)",
+   "start": "2027-04-02",
+   "end": "2027-04-05",
+   "allDay": true,
+   "location": "Autódromo Internacional de Goiânia Ayrton Senna, Rodovia GO 020 - Km 04 s/n Parque Lozandes - Alphaville Araguaia, Goiânia - GO, 74775-013, Brasil",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-7",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Valência (3) - SBK, SSP, SPB, WCR",
+   "start": "2027-04-02",
+   "end": "2027-04-05",
+   "allDay": true,
+   "location": "Circuito Ricardo Tormo, Salida, Autovía del Este, 334, 46380 Cheste, Valencia, Espanha",
+   "description": ""
+  },
+  {
+   "id": "motogp-11",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Argentina (4)",
+   "start": "2027-04-09",
+   "end": "2027-04-12",
+   "allDay": true,
+   "location": "Autódromo Oscar Alfredo Gálvez, Av. Coronel Roca 6902, C1439 Cdad. Autónoma de Buenos Aires, Argentina",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-8",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Assen (4) - SBK, SSP, SPB",
+   "start": "2027-04-16",
+   "end": "2027-04-19",
+   "allDay": true,
+   "location": "TT Circuit Assen, De Haar 9, 9405 TE Assen, Países Baixos",
+   "description": ""
+  },
+  {
+   "id": "motogp-12",
+   "championship": "motogp",
+   "title": "Testes Red Bull Rookies Cup - Jerez",
+   "start": "2027-04-19",
+   "end": "2027-04-22",
+   "allDay": true,
+   "location": "",
+   "description": ""
+  },
+  {
+   "id": "motogp-13",
+   "championship": "motogp",
+   "title": "MotoGP - GP dos EUA (5) + Baggers World CUP (1)",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "allDay": true,
+   "location": "Circuito das Américas, 9201 Circuit of the Americas Blvd, Del Valle, TX 78617, Estados Unidos",
+   "description": "GP dos Estados Unidos, quinto da temporada"
+  },
+  {
+   "id": "motogp-14",
+   "championship": "motogp",
+   "title": "MotoGP - GP de Espanha (6) + Red Bull Rookies Cup (1)",
+   "start": "2027-05-07",
+   "end": "2027-05-10",
+   "allDay": true,
+   "location": "Circuito Permanente de Jerez, Carretera de Arcos-Jerez de la Frontera, Km 10, 11405 Jerez de la Frontera, Cádiz, Espanha",
+   "description": ""
+  },
+  {
+   "id": "motogp-15",
+   "championship": "motogp",
+   "title": "MotoGP - GP de França (7) + Baggers World CUP (2) + Red Bull Rookies Cup (2)",
+   "start": "2027-05-14",
+   "end": "2027-05-17",
+   "allDay": true,
+   "location": "Bugatti Circuit, Circuit Bugatti, 72100 Le Mans, França",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-9",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Aragão (5) - SBK, SSP, SPB",
+   "start": "2027-05-21",
+   "end": "2027-05-24",
+   "allDay": true,
+   "location": "Ciudad del Motor de Aragón, Crta, A-2404, km 1, 44600, Teruel, Espanha",
+   "description": ""
+  },
+  {
+   "id": "motogp-16",
+   "championship": "motogp",
+   "title": "MotoGP - GP de Itália (8) + Baggers World CUP (3) + Red Bull Rookies Cup (3)",
+   "start": "2027-05-28",
+   "end": "2027-05-31",
+   "allDay": true,
+   "location": "Mugello Circuit, 50038 Scarperia e San Piero FI, Itália",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-10",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Most (6) - SBK, SSP, WCR",
+   "start": "2027-06-04",
+   "end": "2027-06-07",
+   "allDay": true,
+   "location": "AUTODROM MOST, Tvrzova 5, Souš, 435 02 Most-Most 9, Chéquia",
+   "description": ""
+  },
+  {
+   "id": "motogp-17",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Catalunha (9) + Baggers World CUP (4)",
+   "start": "2027-06-11",
+   "end": "2027-06-14",
+   "allDay": true,
+   "location": "Circuito da Catalunha, Mas La Moreneta s/n, 08160 Montmeló, Barcelona, Espanha",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-11",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Misano (7) - SBK, SSP, SPB, WCR",
+   "start": "2027-06-18",
+   "end": "2027-06-21",
+   "allDay": true,
+   "location": "Misano World Circuit Marco Simoncelli, Viale Daijiro Kato, 10, 47843 Misano Adriatico RN, Itália",
+   "description": ""
+  },
+  {
+   "id": "motogp-18",
+   "championship": "motogp",
+   "title": "MotoGP - GP dos Países Baixos (10) + Baggers World CUP (5) + Red Bull Rookies Cup (4)",
+   "start": "2027-06-25",
+   "end": "2027-06-28",
+   "allDay": true,
+   "location": "TT Circuit Assen, De Haar 9, 9405 TE Assen, Países Baixos",
+   "description": ""
+  },
+  {
+   "id": "motogp-19",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Alemanha (11) + Red Bull Rookies Cup (5)",
+   "start": "2027-07-09",
+   "end": "2027-07-12",
+   "allDay": true,
+   "location": "Sachsenring, 09353 Oberlungwitz, Alemanha",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-12",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Donington Park (8) - SBK, SSP, SPB",
+   "start": "2027-07-09",
+   "end": "2027-07-12",
+   "allDay": true,
+   "location": "Donington Park, Castle Donington, Derby DE74 2RP, Reino Unido",
+   "description": ""
+  },
+  {
+   "id": "motogp-20",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Chéquia (12)",
+   "start": "2027-07-16",
+   "end": "2027-07-19",
+   "allDay": true,
+   "location": "Circuito Masaryk, Masarykův okruh 201, 664 81 Ostrovačice, Chéquia",
+   "description": ""
+  },
+  {
+   "id": "motogp-21",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Grã-Bretanha (13)",
+   "start": "2027-08-13",
+   "end": "2027-08-16",
+   "allDay": true,
+   "location": "Circuito de Silverstone, Silverstone Circuit, Towcester NN12 8TN, Reino Unido",
+   "description": ""
+  },
+  {
+   "id": "motogp-22",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Áustria (14) + Baggers World CUP (6) + Red Bull Rookies Cup (6)",
+   "start": "2027-08-27",
+   "end": "2027-08-30",
+   "allDay": true,
+   "location": "Red Bull Ring Str. 1, 8724 Spielberg, Áustria",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-13",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Never Magny-Cours (9) - SBK, SSP, SPB, WCR",
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "allDay": true,
+   "location": "Circuito de Nevers Magny-Cours, Technopôle CS 80001, 58471 Magny-Cours, França",
+   "description": ""
+  },
+  {
+   "id": "motogp-23",
+   "championship": "motogp",
+   "title": "MotoGP - GP de São Marino (15) + Red Bull Rookies Cup (7)",
+   "start": "2027-09-10",
+   "end": "2027-09-13",
+   "allDay": true,
+   "location": "Misano World Circuit Marco Simoncelli, Viale Daijiro Kato, 10, 47843 Misano Adriatico RN, Itália",
+   "description": ""
+  },
+  {
+   "id": "motogp-24",
+   "championship": "motogp",
+   "title": "MotoGP - GP de Aragão (16) + Baggers World CUP (7)",
+   "start": "2027-09-17",
+   "end": "2027-09-20",
+   "allDay": true,
+   "location": "Ciudad del Motor de Aragón, Crta, A-2404, km 1, 44600, Teruel, Espanha",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-14",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Cremona (10) - SBK, SSP, WCR",
+   "start": "2027-09-24",
+   "end": "2027-09-27",
+   "allDay": true,
+   "location": "Cremona Circuit \"Angelo Bergamonti\", SP70, 3, 26040 Ca' De' Soresini CR, Itália",
+   "description": ""
+  },
+  {
+   "id": "motogp-25",
+   "championship": "motogp",
+   "title": "MotoGP - GP de Portugal (17) + Baggers World CUP (8)",
+   "start": "2027-10-01",
+   "end": "2027-10-04",
+   "allDay": true,
+   "location": "Autódromo Internacional do Algarve, Sítio do Escampadinho, Mexilhoeira Grande, 8500-148 Portimão, Portugal",
+   "description": ""
+  },
+  {
+   "id": "motogp-26",
+   "championship": "motogp",
+   "title": "MotoGP - GP do Japão (18)",
+   "start": "2027-10-15",
+   "end": "2027-10-18",
+   "allDay": true,
+   "location": "Twin Ring Motegi, 120-1 Hiyama, Motegi, Haga District, Tochigi 321-3533, Japão",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-15",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Estoril (11) - SBK, SSP, SPB",
+   "start": "2027-10-15",
+   "end": "2027-10-18",
+   "allDay": true,
+   "location": "Autódromo Fernanda Pires da Silva, Av. Alfredo César Torres, 2646-901 Alcabideche, Portugal",
+   "description": ""
+  },
+  {
+   "id": "motogp-27",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Malásia (19)",
+   "start": "2027-10-22",
+   "end": "2027-10-25",
+   "allDay": true,
+   "location": "Circuito Internacional de Sepang, Jalan Pekeliling, 64000 Sepang, Selangor, Malásia",
+   "description": ""
+  },
+  {
+   "id": "motogp-28",
+   "championship": "motogp",
+   "title": "MotoGP - GP  da Indonésia (20)",
+   "start": "2027-10-29",
+   "end": "2027-11-01",
+   "allDay": true,
+   "location": "Pertamina Mandalika International Circuit, Jl. Sengkol, Kuta, Kec. Pujut, Kabupaten Lombok Tengah, Nusa Tenggara Bar. 83573, Indonésia",
+   "description": ""
+  },
+  {
+   "id": "worldsbk-16",
+   "championship": "worldsbk",
+   "title": "WorldSBK - Xangai (12) - SBK, SSP",
+   "start": "2027-10-29",
+   "end": "2027-11-01",
+   "allDay": true,
+   "location": "Circuito Internacional de Xangai, China, Shang Hai Shi, Jia Ding Qu, 伊宁路2000号 邮政编码: 201800",
+   "description": ""
+  },
+  {
+   "id": "motogp-29",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Austrália (21)",
+   "start": "2027-11-12",
+   "end": "2027-11-15",
+   "allDay": true,
+   "location": "Adelaide Park Lands (Park 19), B26, Adelaide SA 5000, Austrália",
+   "description": ""
+  },
+  {
+   "id": "motogp-30",
+   "championship": "motogp",
+   "title": "MotoGP - GP da Comunidade Valenciana (22)",
+   "start": "2027-11-26",
+   "end": "2027-11-29",
+   "allDay": true,
+   "location": "Circuito Ricardo Tormo, Salida, Autovía del Este, 334, 46380 Cheste, Valencia, Espanha",
+   "description": ""
+  }
+ ]
+}
