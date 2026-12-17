@@ -1,4 +1,4 @@
-const CACHE='motojornal-shell-v3';const SHELL=['./','./index.html','./runtime-config.js','./calendar-data.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='motojornal-shell-v4';const SHELL=['./','./index.html','./runtime-config.js','./calendar-data.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const IMG_CACHE='motojornal-images-v1';const IMG_MAX=120;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('motojornal-shell-')&&k!==CACHE)||(k.startsWith('motojornal-images-')&&k!==IMG_CACHE)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
