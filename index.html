@@ -149,7 +149,7 @@ const champById=id=>CALENDAR_DATA.championships.find(c=>c.id===id)||{id,name:id,
 let calSelected=stored('calFilters',null);
 if(!Array.isArray(calSelected))calSelected=CALENDAR_DATA.championships.map(c=>c.id);
 calSelected=calSelected.filter(id=>CALENDAR_DATA.championships.some(c=>c.id===id));
-let calCursor=null,calDay=null,calEvent=null;
+let calCursor=null,calDay=null,calEvent=null,calFiltersOpen=false;
 const calISO=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const calParse=v=>{const d=new Date(String(v).slice(0,10)+'T12:00:00');return isNaN(d)?null:d};
 /* fim exclusivo nos eventos de dia inteiro: último dia = end - 1 */
@@ -176,7 +176,7 @@ function calendarPage(){
   const upcoming=calVisible().filter(e=>{const r=calRange(e);return r&&calISO(r.en)>=calISO(today)}).slice(0,10);
   const filters=CALENDAR_DATA.championships.map(c=>`<button type="button" class="cal-filter" data-cal-filter="${esc(c.id)}" aria-pressed="${calSelected.includes(c.id)}"><span class="dot" style="background:${esc(c.color)}"></span>${esc(c.name)}</button>`).join('');
   return head('Calendário','Todos os campeonatos, dia a dia.')
-   +`<div class="cal-filters" role="group" aria-label="Filtrar campeonatos">${filters}<span class="cal-actions"><button type="button" data-cal-all>Selecionar todos</button><button type="button" data-cal-none>Limpar</button></span></div>`
+   +`<div style="display:flex;justify-content:space-between;align-items:center;margin:4px 0 10px"><strong>${calSelected.length} de ${CALENDAR_DATA.championships.length} campeonatos</strong><button type="button" data-cal-toggle style="background:#ffed00;color:#06171d;border:0;border-radius:20px;padding:9px 16px;font-weight:900">${calFiltersOpen?'Fechar filtros':'Filtros'}</button></div>`+(calFiltersOpen?`<div class="cal-filters" role="group" aria-label="Filtrar campeonatos">${filters}<span class="cal-actions"><button type="button" data-cal-all>Selecionar todos</button><button type="button" data-cal-none>Limpar</button></span></div>`:'')
    +`<div class="panel"><div class="cal-head"><span class="cal-nav"><button type="button" data-cal-month="-1" aria-label="Mês anterior">‹</button></span><h2>${esc(monthName)}</h2><span class="cal-nav"><button type="button" data-cal-month="1" aria-label="Mês seguinte">›</button></span></div>`
    +`<div class="cal-grid">${['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'].map(d=>`<span class="cal-dow">${d}</span>`).join('')}${cells}</div></div>`
    +title('Eventos de '+calParse(calDay).toLocaleDateString('pt-PT',{day:'numeric',month:'long',year:'numeric'}))
@@ -256,7 +256,7 @@ if(['home','news','podcast','mag','calendar','more','favorites','notifications']
 go('home')}catch{toast('Destino indisponível.')}}try{pushPlugin()?.addListener('notificationActionPerformed',openPush)?.catch?.(()=>{});pushPlugin()?.addListener('notificationReceived',e=>toast(e?.notification?.title||'Nova notícia MotoJornal'))?.catch?.(()=>{})}catch{}
 document.getElementById('menu').innerHTML=ico('menu');document.getElementById('menu').onclick=()=>go('more');document.getElementById('brand').onclick=()=>go('home');document.getElementById('search').innerHTML=ico('search');document.getElementById('search').onclick=()=>go('search');
 document.addEventListener('click',async e=>{let ad=e.target.closest('[data-ad-click]');if(ad)metric(ad.dataset.adClick,'click');let b=e.target.closest('button');if(!b)return;let d=b.dataset;if('calFilter'in d){calSelected=calSelected.includes(d.calFilter)?calSelected.filter(x=>x!==d.calFilter):[...calSelected,d.calFilter];put('calFilters',calSelected);render();return}
-if('calAll'in d){calSelected=CALENDAR_DATA.championships.map(c=>c.id);put('calFilters',calSelected);render();return}
+if('calToggle'in d){calFiltersOpen=!calFiltersOpen;render();return}if('calAll'in d){calSelected=CALENDAR_DATA.championships.map(c=>c.id);put('calFilters',calSelected);render();return}
 if('calNone'in d){calSelected=[];put('calFilters',calSelected);render();return}
 if(d.calMonth){calCursor=new Date(calCursor.getFullYear(),calCursor.getMonth()+Number(d.calMonth),1,12);render();return}
 if(d.calDay){calDay=d.calDay;const p=calParse(calDay);calCursor=new Date(p.getFullYear(),p.getMonth(),1,12);render();return}
