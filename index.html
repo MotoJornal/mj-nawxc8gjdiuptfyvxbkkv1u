@@ -96,9 +96,9 @@ function calValidData(d){
     if(!d||typeof d!=='object'||!Array.isArray(d.events)||!d.events.length||d.events.length>500)return null;
     const updated=String(d.updated||'');
     if(!/^\d{4}-\d{2}-\d{2}([T ]\d{2}:\d{2}(:\d{2})?(Z|[+-]\d{2}:?\d{2})?)?$/.test(updated)||isNaN(new Date(updated)))return null;
-    const events=[];
+    const champs={};for(const c of (d.championships||[])){if(c&&c.id)champs[c.id]={id:String(c.id),name:String(c.name||c.id),color:/^#[0-9a-f]{6}$/i.test(c.color||'')?c.color:'#06171d'}};const events=[];
     for(const e of d.events){
-      if(!e||!CAL_CHAMPS[e.championship])return null;
+      if(!e||!champs[e.championship])return null;
       const title=String(e.title||'').trim(),start=String(e.start||''),end=String(e.end||e.start||'');
       if(!title||title.length>200)return null;
       if(!/^\d{4}-\d{2}-\d{2}([T ]\d{2}:\d{2}(:\d{2})?(Z|[+-]\d{2}:?\d{2})?)?$/.test(start))return null;
@@ -109,9 +109,9 @@ function calValidData(d){
         championship:e.championship,title,start,end,allDay:!!e.allDay,
         location:String(e.location||'').slice(0,500),description:String(e.description||'').slice(0,2000)});
     }
-    if(!events.some(e=>e.championship==='motogp')||!events.some(e=>e.championship==='worldsbk'))return null;
+    
     events.sort((a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title));
-    return {updated,championships:[CAL_CHAMPS.motogp,CAL_CHAMPS.worldsbk],events};
+    return {updated,championships:Object.values(champs),events};
   }catch{return null}
 }
 let CALENDAR_DATA=calValidData(CALENDAR_EMBEDDED);
@@ -133,7 +133,7 @@ async function refreshCalendar(){
     if(JSON.stringify(remote)===JSON.stringify(CALENDAR_DATA))return;
     CALENDAR_DATA=remote;
     put('calendarData',remote);
-    calSelected=calSelected.filter(id=>CALENDAR_DATA.championships.some(c=>c.id===id));
+    if(calSelected.length<3)calSelected=CALENDAR_DATA.championships.map(c=>c.id);else calSelected=calSelected.filter(id=>CALENDAR_DATA.championships.some(c=>c.id===id));
     if(page==='calendar')render();
   }catch{/* sem rede ou JSON inválido: mantém a cópia atual */}
   finally{calRefreshing=false}
@@ -175,7 +175,7 @@ function calendarPage(){
   const dayEvents=calEventsOn(calDay);
   const upcoming=calVisible().filter(e=>{const r=calRange(e);return r&&calISO(r.en)>=calISO(today)}).slice(0,10);
   const filters=CALENDAR_DATA.championships.map(c=>`<button type="button" class="cal-filter" data-cal-filter="${esc(c.id)}" aria-pressed="${calSelected.includes(c.id)}"><span class="dot" style="background:${esc(c.color)}"></span>${esc(c.name)}</button>`).join('');
-  return head('Calendário','MotoGP e WorldSBK, dia a dia.')
+  return head('Calendário','Todos os campeonatos, dia a dia.')
    +`<div class="cal-filters" role="group" aria-label="Filtrar campeonatos">${filters}<span class="cal-actions"><button type="button" data-cal-all>Selecionar todos</button><button type="button" data-cal-none>Limpar</button></span></div>`
    +`<div class="panel"><div class="cal-head"><span class="cal-nav"><button type="button" data-cal-month="-1" aria-label="Mês anterior">‹</button></span><h2>${esc(monthName)}</h2><span class="cal-nav"><button type="button" data-cal-month="1" aria-label="Mês seguinte">›</button></span></div>`
    +`<div class="cal-grid">${['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'].map(d=>`<span class="cal-dow">${d}</span>`).join('')}${cells}</div></div>`
