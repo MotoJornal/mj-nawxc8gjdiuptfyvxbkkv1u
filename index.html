@@ -134,6 +134,10 @@ async function refreshCalendar(){
     CALENDAR_DATA=remote;
     put('calendarData',remote);
     if(calSelected.length<3)calSelected=CALENDAR_DATA.championships.map(c=>c.id);else calSelected=calSelected.filter(id=>CALENDAR_DATA.championships.some(c=>c.id===id));
+/* calendários novos entram ativos por defeito, sem reativar os que o utilizador desligou */
+let calKnown=stored('calKnown',null);
+if(!Array.isArray(calKnown)){if(CALENDAR_DATA.championships.some(c=>c.id==='outros-eventos')&&!calSelected.includes('outros-eventos'))calSelected.push('outros-eventos');calKnown=CALENDAR_DATA.championships.map(c=>c.id);put('calKnown',calKnown);put('calFilters',calSelected);}
+else{let novos=CALENDAR_DATA.championships.map(c=>c.id).filter(id=>!calKnown.includes(id));if(novos.length){calSelected=[...new Set([...calSelected,...novos])];calKnown=[...new Set([...calKnown,...novos])];put('calKnown',calKnown);put('calFilters',calSelected);}}
     if(page==='calendar')render();
   }catch{/* sem rede ou JSON inválido: mantém a cópia atual */}
   finally{calRefreshing=false}
